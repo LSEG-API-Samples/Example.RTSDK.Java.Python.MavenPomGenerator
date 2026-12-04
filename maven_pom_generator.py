@@ -14,7 +14,7 @@ based on version, JDK compatibility, and API selection. Supports RTSDK versions
 """
 
 import argparse
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
@@ -91,7 +91,7 @@ def setup_argument_parser(config: dict[str, Any]) -> argparse.ArgumentParser:
 
 def build_sdk_context(
     api: str,
-    input_version: str,
+    input_sdk_version: str,
     jdk_version: int,
     config: dict[str, Any]
 ) -> dict[str, Any]:
@@ -99,7 +99,7 @@ def build_sdk_context(
     
     Args:
         api: API type (EMA or ETA)
-        input_version: Requested RTSDK version
+        input_sdk_version: Requested RTSDK version
         jdk_version: Requested JDK version
         config: Configuration dictionary
         
@@ -110,20 +110,19 @@ def build_sdk_context(
     supported_jdk_jfx = config.get('support_jdk_jfx_versions', {})
     latest_version = config.get('latest_version', '')
     
-    # Resolve RTSDK version (fallback to latest if not found)
-    if input_version not in available_versions:
+    # Invalid versions deliberately fall back so the CLI can always produce a POM.
+    if input_sdk_version not in available_versions:
         api_version = latest_version
         print(f'Version not found; using latest: {latest_version}')
     else:
-        api_version = available_versions[input_version]
+        api_version = available_versions[input_sdk_version]
         print(f'API version: {api_version}')
     
-    # Resolve JavaFX version
+    # JDK and JavaFX compatibility is defined together in the YAML config.
     javafx_version = supported_jdk_jfx[jdk_version]
     print(f'Java SDK: {jdk_version}')
     print(f'JavaFX SDK: {javafx_version}')
     
-    # Determine JUnit scope based on API
     junit_scope = 'compile' if api == 'ETA' else 'test'
     
     return {

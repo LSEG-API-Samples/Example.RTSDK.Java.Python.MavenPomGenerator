@@ -261,15 +261,20 @@ Run tests only in the same activated project virtual environment from the "How t
 - **pom.xml generation**: Valid XML output with correct properties and dependencies
 - **End-to-end workflows**: Complete scenarios with various API/JDK combinations
 
+## Project guides
+
+- [Development guide](docs/development-guide.md) explains how `maven_pom_generator.py` builds the generated POM.
+- [Test guide](docs/test-guide.md) describes the pytest suite, its shared fixtures, and what each test module covers.
+
 ## <a id="ref"></a>References
 
-- [Real-Time SDK Java page](https://developers.lseg.com/en/api-catalog/real-time-opnsrc/rt-sdk-java) on the [LSEG Developers Community](https://developers.lseg.com/) website.
-- [Real-Time SDK Family](https://developers.lseg.com/en/use-cases-catalog/real-time) page.
+- [Real-Time SDK Java page](https://developers.lseg.com/en/api-catalog/real-time-opnsrc/rt-sdk-java) on the [LSEG Developers Community](https://developers.lseg.com/) website
+- [Real-Time SDK Family](https://developers.lseg.com/en/use-cases-catalog/real-time) page
 - [Apache Maven Project page](https://www.apache.org/)
 - [Maven Getting Started Guide](https://maven.apache.org/guides/getting-started/)
 - [Maven in 5 Minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 - [Maven Central Repository Search](https://search.maven.org/)
-- [Developer Article: How to Set Up Refinitiv Real-Time SDK Java Application with Maven](https://developers.lseg.com/en/article-catalog/article/how-to-set-up-refinitiv-real-time-sdk-java-application-with-mave).
-- [Developer Article: How to deploy and run Real-Time Java Application with Maven in Docker](https://developers.lseg.com/en/article-catalog/article/how-to-deploy-and-run-real-time-java-application-with-maven-in-d).
+- [Developer Article: How to Set Up Refinitiv Real-Time SDK Java Application with Maven](https://developers.lseg.com/en/article-catalog/article/how-to-set-up-refinitiv-real-time-sdk-java-application-with-mave)
+- [Developer Article: How to deploy and run Real-Time Java Application with Maven in Docker](https://developers.lseg.com/en/article-catalog/article/how-to-deploy-and-run-real-time-java-application-with-maven-in-d)
 - [How to Set Up Real-Time SDK Java Application with Maven on the Eclipse IDE](https://developers.lseg.com/en/article-catalog/article/how-to-set-up-real-time-sdk-java-application-with-maven-on-the-e) on the the [LSEG Developer Community](https://developers.lseg.com/) website.
-- [JavaFX](https://gluonhq.com/products/javafx/) product website.
+- [JavaFX](https://gluonhq.com/products/javafx/) product website
