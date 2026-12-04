@@ -1,6 +1,6 @@
 # RTSDK Java Maven Pom file Generator (using Python)
-- version: 1.0
-- Last update: October 2026
+- version: 2.0
+- Last update: December 2026
 - Environment: Windows
 - Prerequisite: [Prerequisite](#prerequisite)
 
